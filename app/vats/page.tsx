@@ -499,7 +499,7 @@ export default function VATSPage() {
       <section className="border-b border-border bg-muted/30 py-16 md:py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="mb-4 text-3xl font-bold md:text-4xl">Подключение Виртуальной АТС</h2>
+            <h2 className="mb-4 text-3xl font-bold md:text-4xl">Подключение Виртуальной АТС через сайты партнеров</h2>
             <p className="mb-8 text-lg text-muted-foreground">
               Ознакомиться с тарифами и подключить Виртуальную АТС от ФТС вы можете на сайтах наших партнёров
             </p>
