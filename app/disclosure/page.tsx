@@ -42,7 +42,6 @@ const anchors = [
   { id: "tech", label: "Технологический стек" },
   { id: "registry", label: "Реестр российского ПО" },
   { id: "documents", label: "Документы и сертификаты" },
-  { id: "availability", label: "Доступность информации" },
 ]
 
 function SectionHeader({
