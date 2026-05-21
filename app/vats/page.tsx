@@ -619,7 +619,10 @@ export default function VATSPage() {
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <Button asChild>
-                    <Link href="/docs">Подробнее об официальных сведениях</Link>
+                    <Link href="/disclosure">Раскрытие информации</Link>
+                  </Button>
+                  <Button variant="outline" asChild>
+                    <Link href="/docs">Документы</Link>
                   </Button>
                   <Button variant="outline" asChild>
                     <Link href="/pricing">Смотреть тарифы</Link>

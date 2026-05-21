@@ -108,6 +108,12 @@ export default function PricingPage() {
               Фиксированные цены на программные продукты, решения на основе искусственного интеллекта (AI),
               корпоративные информационные системы и системную интеграцию.
             </p>
+            <p className="mt-6 text-sm text-muted-foreground">
+              <Link href="/disclosure" className="underline underline-offset-4 hover:text-foreground">
+                Раскрытие информации в соответствии с требованиями к российским разработчикам программного
+                обеспечения
+              </Link>
+            </p>
           </div>
         </div>
       </section>
@@ -147,7 +153,7 @@ export default function PricingPage() {
                         className="mb-2 w-fit"
                         style={{ background: "rgb(190, 18, 18)", color: "rgb(255, 255, 255)" }}
                       >
-                        Популярный
+                        По��улярный
                       </Badge>
                     )}
                     <CardTitle className="text-2xl">{plan.name}</CardTitle>

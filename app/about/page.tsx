@@ -255,6 +255,15 @@ export default function AboutPage() {
                   № 8839 от 21.01.2021). Исключительные права принадлежат ООО «ФТС» — Обществу с ограниченной
                   ответственностью «Фьюче Текнолоджи Солюшинс».
                 </p>
+                <div className="mt-4 flex flex-wrap gap-3">
+                  <Button asChild>
+                    <Link href="/disclosure">Раскрытие информации</Link>
+                  </Button>
+                </div>
+                <p className="mt-3 text-xs text-muted-foreground">
+                  Раскрытие информации в соответствии с требованиями к российским разработчикам программного
+                  обеспечения.
+                </p>
               </CardContent>
             </Card>
           </div>
