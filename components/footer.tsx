@@ -130,7 +130,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/disclosure" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Раскрытие информации
+                  Раскрытие информации (информация по требованиям Минцифры России)
                 </Link>
               </li>
               <li>

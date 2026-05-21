@@ -42,7 +42,6 @@ const anchors = [
   { id: "tech", label: "Технологический стек" },
   { id: "registry", label: "Реестр российского ПО" },
   { id: "documents", label: "Документы и сертификаты" },
-  { id: "availability", label: "Доступность информации" },
 ]
 
 function SectionHeader({
@@ -569,20 +568,6 @@ export default function DisclosurePage() {
             </Card>
           </section>
 
-          {/* БЛОК 9. Доступность информации */}
-          <section id="availability">
-            <SectionHeader icon={Globe} number="9" title="Доступность информации" />
-
-            <Card>
-              <CardContent className="p-6 md:p-8">
-                <p className="leading-relaxed text-muted-foreground">
-                  Официальный сайт ООО «ФТС» функционирует в круглосуточном режиме и обеспечивает свободный доступ к
-                  размещённым документам и информации без необходимости регистрации или предоставления персональных
-                  данных.
-                </p>
-              </CardContent>
-            </Card>
-          </section>
         </div>
       </div>
     </main>
