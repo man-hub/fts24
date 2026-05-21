@@ -432,11 +432,74 @@ export default function VATSPage() {
         </div>
       </section>
 
+      {/* Pricing Cards */}
+      <section id="pricing" className="border-b border-border py-16 md:py-20">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-6xl">
+            <div className="mb-12 text-center">
+              <h2 className="mb-4 text-3xl font-bold md:text-4xl">Тарифы Виртуальной АТС</h2>
+              <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+                Выберите оптимальный тариф для вашего бизнеса
+              </p>
+            </div>
+
+            <div className="grid gap-8 lg:grid-cols-3">
+              {pricing.map((plan, index) => (
+                <Card
+                  key={index}
+                  className={plan.popular ? "border-primary shadow-lg relative" : "relative"}
+                  style={plan.popular ? { borderColor: "rgb(190, 18, 18)" } : undefined}
+                >
+                  <CardHeader>
+                    {plan.popular && (
+                      <Badge
+                        className="mb-2 w-fit"
+                        style={{ background: "rgb(190, 18, 18)", color: "rgb(255, 255, 255)" }}
+                      >
+                        Популярный
+                      </Badge>
+                    )}
+                    <CardTitle className="text-2xl">{plan.name}</CardTitle>
+                    <div className="mt-4">
+                      <span className="text-4xl font-bold">{plan.price}</span>
+                      <span className="text-muted-foreground"> {plan.period}</span>
+                    </div>
+                  </CardHeader>
+                  <CardContent className="space-y-4">
+                    <p className="text-sm font-medium text-muted-foreground">Включено:</p>
+                    <ul className="space-y-3">
+                      {plan.features.map((feature, idx) => (
+                        <li key={idx} className="flex items-start gap-2">
+                          <Check className="h-5 w-5 shrink-0 text-primary" style={{ color: "rgb(190, 18, 18)" }} />
+                          <span className="text-sm">{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <Button className="w-full" variant={plan.popular ? "default" : "outline"} asChild>
+                      <Link href="/contacts#request-form">Оставить заявку</Link>
+                    </Button>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+
+            <div className="mt-8 text-center">
+              <Button variant="outline" asChild>
+                <Link href="/pricing">
+                  Все тарифы и стоимость услуг
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Partners */}
-      <section id="pricing" className="border-b border-border bg-muted/30 py-16 md:py-20">
+      <section className="border-b border-border bg-muted/30 py-16 md:py-20">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2 className="mb-4 text-3xl font-bold md:text-4xl">Подключение Виртуальной АТС</h2>
+            <h2 className="mb-4 text-3xl font-bold md:text-4xl">Подключение Виртуальной АТС через сайты партнеров</h2>
             <p className="mb-8 text-lg text-muted-foreground">
               Ознакомиться с тарифами и подключить Виртуальную АТС от ФТС вы можете на сайтах наших партнёров
             </p>
@@ -556,7 +619,10 @@ export default function VATSPage() {
                 </p>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <Button asChild>
-                    <Link href="/docs">Подробнее об официальных сведениях</Link>
+                    <Link href="/disclosure">Раскрытие информации</Link>
+                  </Button>
+                  <Button variant="outline" asChild>
+                    <Link href="/docs">Документы</Link>
                   </Button>
                   <Button variant="outline" asChild>
                     <Link href="/pricing">Смотреть тарифы</Link>

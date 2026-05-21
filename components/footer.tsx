@@ -129,12 +129,12 @@ export function Footer() {
             </div>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/docs" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Раскрытие информации в соответствии с требованиями к российским разработчикам программного обеспечения
+                <Link href="/disclosure" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Раскрытие информации
                 </Link>
               </li>
               <li>
-                <Link href="/docs#documents" className="text-muted-foreground hover:text-foreground transition-colors">
+                <Link href="/docs" className="text-muted-foreground hover:text-foreground transition-colors">
                   Документы
                 </Link>
               </li>
